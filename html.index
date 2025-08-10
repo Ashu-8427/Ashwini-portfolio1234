@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashwini | Electronics & Communication Engineer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e6f2ff;
+            color: #333;
+        }
+        header {
+            background-color: #3399ff;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin: 5px 0;
+        }
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #0066cc;
+            border-bottom: 2px solid #cce0ff;
+            padding-bottom: 5px;
+        }
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        ul li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .contact-info {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .contact-info p {
+            margin: 3px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ashwini</h1>
+        <p>Electronics & Communication Engineering Student</p>
+        <div class="contact-info">
+            <p>Kundapura, Karnataka</p>
+            <p>📞 8123658427 | ✉ <a href="mailto:ashwinisurendrashetty@gmail.com">ashwinisurendrashetty@gmail.com</a></p>
+            <p><a href="https://www.linkedin.com/in/ashwini4589ba2b3" target="_blank">LinkedIn Profile</a></p>
+        </div>
+    </header>
+
+    <section>
+        <h2>Personal Details</h2>
+        <ul>
+            <li><strong>Date of Birth:</strong> 24/11/2003</li>
+            <li><strong>Father's Name:</strong> Surendra Shetty</li>
+            <li><strong>Mother's Name:</strong> Parvathi</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Objective</h2>
+        <p>To secure a responsible career opportunity to fully utilize my training and skills, while making a significant contribution to the success of the company.</p>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <ul>
+            <li><strong>Bachelor of Engineering in Electronics and Communication</strong> - Moodlakatte Institute Of Technology, Kundapura (2022-2026) - 8.15 CGPA</li>
+            <li><strong>Intermediate</strong> - R.N Shetty P U College, Kundapura (2022) - 88.8%</li>
+            <li><strong>SSLC</strong> - SMT High School, Kodlady (2020) - 86.4%</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>Verilog</li>
+            <li>Digital Electronics</li>
+            <li>MATLAB</li>
+            <li>Embedded Systems</li>
+            <li>Basics of C and C++</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Student Management SGPA and CGPA Calculator:</strong> Designed and developed a user-friendly calculator to compute SGPA and CGPA for students, enabling easy grade tracking and performance evaluation.</li>
+            <li><strong>Automatic School Bell:</strong> Created an automated system to schedule and ring school bells at predetermined times, ensuring punctuality and reducing manual work.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Languages</h2>
+        <ul>
+            <li>English</li>
+            <li>Hindi</li>
+            <li>Kannada</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Certifications</h2>
+        <ul>
+            <li>UiPath SKILL-A-THON Badge</li>
+            <li>Coursera: Data Analysis with R Programming</li>
+            <li>NPTEL: CMOS Digital VLSI Design</li>
+        </ul>
+    </section>
+
+</body>
+</html>
